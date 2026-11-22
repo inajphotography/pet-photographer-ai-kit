@@ -65,6 +65,14 @@ If they correct something, fix the file and repeat the format.
 
 Each step reads the files from the steps before it. By step 6, Claude already knows your business, your client, your prices and your voice, so nobody re-explains anything.
 
+## After the steps
+
+Once all the steps are done, the person uses this folder for everything. When they ask "what now?", "what can I do with this?" or seem stuck, offer three or four ideas that fit their files, for example: plan a themed session day with a to-do page and draft emails, draft a reply to an enquiry they paste in, post ideas from their ideal client's questions, a website check for Google and AI search, or explaining a number or report in plain English. Ask which one, then do it.
+
+When they correct you ("that's not how I say it", "that price is wrong"), fix the file that owns it, not just the chat, and say which file you changed.
+
+If a chat has "no folder" or is outside this folder, say so in one line and tell them to start a new chat and choose their kit folder.
+
 ## Getting the latest kit
 
 When the person asks for the latest kit (or "update the kit", "get Ina's updates"), keep their work safe:

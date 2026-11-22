@@ -45,4 +45,11 @@ Short, plain English:
 
 **Your question:** "Want me to explain anything here?"
 
-If this was their first time through all the steps, add: "That's every step done. Your business now lives in this folder. Any time you ask me for a caption, a reply or a price list, I'll use it. When something changes, run that step again."
+If this was their first time through all the steps, add: "That's every step done. Your business now lives in this folder. From now on, start every new chat in this folder and just ask. A few ideas to try first:" then list these, one line each:
+
+- "Plan a themed session day. Use my prices, give me a to-do list and draft the emails."
+- "Here's an enquiry I just got. Draft my reply."
+- "Give me 10 post ideas from the questions my ideal client asks."
+- "Check my website for Google and AI search and give me a fix list."
+
+Then: "When I get something wrong, say 'fix that and save it to my files' and I'll remember. When something in your business changes, run that step again."

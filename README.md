@@ -8,6 +8,12 @@ Built by Ina Jalil (Ina J Education) for pet photographers. Run it in a live wor
 
 Every part of your business gets a folder. Every decision gets written into a file. Each step asks you questions one at a time, writes one file, and shows you what it saved. Each step reads the files from the steps before it, so the more you build, the less you re-explain.
 
+## Before you start
+
+- **Talk, don't type.** Click the microphone in the message box and talk your answers. You'll give it far more detail, far faster.
+- **Give it an hour or two.** All 9 steps take most people one to two hours. Breaks are fine. Each step tells you where you're up to.
+- **Always start in your kit folder.** Every new chat, check it says your kit folder under the message box. If it says "no folder", click **Choose folder** and pick it.
+
 ## Start here
 
 1. Install the Claude desktop app from [claude.ai/download](https://claude.ai/download). Sign in and open the **Code** tab.
@@ -28,6 +34,19 @@ Every part of your business gets a folder. Every decision gets written into a fi
 | 6 | `/content-week` | Your first week of posts |
 | 7 | `/enquiry-replies` | Draft replies to the enquiries you get most |
 | 8 | `/security-check` | A check for leaked passwords and client details |
+
+## After the 9 steps: now use it
+
+The folder is your business brain. Open a new chat in your kit folder and ask for what you need. A few to try:
+
+- "Plan a themed session day for March. Use my prices, give me a to-do list with tick boxes, and draft the emails."
+- "Make me a page I can open in my browser with everything I need to do for this campaign."
+- "Here's an enquiry I just got. Draft my reply." (paste it in)
+- "Give me 10 post ideas from the questions my ideal client asks before they book."
+- "Check my website for Google and AI search, and give me a fix list with how long each fix takes."
+- "I don't understand this. Explain it simply." (paste the number or report)
+
+When it gets something wrong, say **"fix that and save it to my files"** so it remembers next time.
 
 ## The rules the kit follows
 

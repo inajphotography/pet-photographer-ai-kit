@@ -75,9 +75,9 @@ if [ -n "$repo_root" ] && origin_url=$(git remote get-url origin 2>/dev/null); t
     *inajphotography/pet-photographer-ai-kit*)
       push_url=$(git remote get-url --push origin 2>/dev/null)
       if [ "$push_url" = "no_push" ]; then
-        pass "Your copy can't send changes back to Ina's kit"
+        pass "Your copy is locked to receive Ina's updates only"
       else
-        warn "Your copy could send changes back to Ina's kit" "git remote set-url --push origin no_push"
+        warn "Quick tidy-up: lock your copy so it only receives Ina's updates (nothing has been sent anywhere)" "git remote set-url --push origin no_push"
       fi ;;
   esac
 fi
