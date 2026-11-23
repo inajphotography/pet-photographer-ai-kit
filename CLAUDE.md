@@ -5,6 +5,9 @@ This folder is your pet photography business, written down so AI can see all of 
 ## Read this first, every session
 
 @business/context.md
+@brand/voice.md
+
+These two load into every conversation, so anything written in their name already knows their business and how they sound. If `brand/voice.md` doesn't exist yet, step 4 (`/voice`) makes it; until then, write plainly and say once that drafts will sound more like them after step 4.
 
 If `business/context.md` doesn't exist yet, the person hasn't done step 1. `/setup-check` and `/security-check` work without it. For anything else, tell them to type `/context-file` first.
 
