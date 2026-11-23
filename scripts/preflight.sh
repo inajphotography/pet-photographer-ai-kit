@@ -34,7 +34,7 @@ elif [ -f "./CLAUDE.md" ] && [ -f "./scripts/preflight.sh" ]; then
   repo_root=$(pwd)
   pass "You're inside your business folder"
 else
-  fail "Not inside your business folder" "Open the pet-photographer-ai-kit folder in Claude Code"
+  fail "Not inside your business folder" "Open your kit folder (the one you named after your business) in Claude Code"
 fi
 
 # 4. All the department folders are there
