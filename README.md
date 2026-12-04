@@ -11,7 +11,7 @@ Every part of your business gets a folder. Every decision gets written into a fi
 ## Before you start
 
 - **Talk, don't type.** Click the microphone in the message box and talk your answers. You'll give it far more detail, far faster.
-- **Give it an hour or two.** All 9 steps take most people one to two hours. Breaks are fine. Each step tells you where you're up to.
+- **Give it an hour or two.** All 10 steps take most people one to two hours. Breaks are fine. Each step tells you where you're up to.
 - **Always start in your kit folder.** Every new chat, check it says your kit folder under the message box. If it says "no folder", click **Choose folder** and pick it.
 
 ## Start here
@@ -34,8 +34,9 @@ Every part of your business gets a folder. Every decision gets written into a fi
 | 6 | `/content-week` | Your first week of posts |
 | 7 | `/enquiry-replies` | Draft replies to the enquiries you get most |
 | 8 | `/security-check` | A check for leaked passwords and client details |
+| 9 | `/ground-rules` | Your own "check with me first" rules, and a map of your files |
 
-## After the 9 steps: now use it
+## After the steps: now use it
 
 The folder is your business brain. Open a new chat in your kit folder and ask for what you need. A few to try:
 

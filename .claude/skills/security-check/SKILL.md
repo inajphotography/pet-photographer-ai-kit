@@ -45,7 +45,9 @@ Short, plain English:
 
 **Your question:** "Want me to explain anything here?"
 
-If this was their first time through all the steps, add: "That's every step done. Your business now lives in this folder. From now on, start every new chat in this folder and just ask. A few ideas to try first:" then list these, one line each:
+If step 9 isn't ticked in `TODO.md` (or you can't tell), add instead: "One step left: type `/ground-rules` in a new chat. It sets your own check-with-me-first rules and adds a map of your files." Then stop.
+
+If step 9 is done and this was their first time through all the steps, add: "That's every step done. Your business now lives in this folder. From now on, start every new chat in this folder and just ask. A few ideas to try first:" then list these, one line each:
 
 - "Plan a themed session day. Use my prices, give me a to-do list and draft the emails."
 - "Here's an enquiry I just got. Draft my reply."

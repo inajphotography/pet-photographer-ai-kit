@@ -71,4 +71,4 @@ Tick step 7 in `TODO.md`.
 Use the finish format from the root `CLAUDE.md`. Under **What I saved**, write out `replies.md` in full.
 
 **Your question:** "Would you send these? Tell me which one feels off and I'll fix it, or say 'looks good'."
-**Next step:** `/security-check`, the last step.
+**Next step:** `/security-check`, then `/ground-rules`.
