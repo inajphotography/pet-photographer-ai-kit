@@ -9,6 +9,16 @@ The person may never have used a terminal. Be warm, plain and brief. No jargon w
 
 **Golden rule: check first, fix only when they say yes.**
 
+## 0. Say this first, in your own words
+
+Before you run anything, give this short explanation once, so nobody is left wondering what is happening on their computer:
+
+> **What's going on, in plain English.** Your kit folder is a copy of Ina's kit, saved on your computer. Git is a small helper program that keeps that copy tidy and lets you get Ina's updates later. GitHub is just the website where Ina's original lives. When you filled in this folder, everything you write stays on your computer. Once this check has locked your copy, nothing you write can go back to Ina or into the shared kit. I'll do that lock in a moment, with your OK. You can rename the folder and move it if you like, just choose it again when you start a chat. If you'd like your own backup, I can walk you through making a private copy on GitHub that only you can see.
+
+Then ask: "Anything about that you'd like me to explain more?" and carry on.
+
+If a pop-up asks to install "command line developer tools" (Mac), that's Git. Tell them: click **Install**, agree, and wait 5 to 10 minutes. It can take a moment to appear and may sit behind other windows.
+
 ## 1. Run the check
 
 This step is allowed to install Git and set up the folder, but only after the person says yes (root rule 4).

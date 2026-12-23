@@ -52,13 +52,17 @@ Treat their answers as the samples, and reflect patterns back after each. A voic
 
 ## 4. Fill the gaps
 
-Ask only what the material didn't show, one at a time, up to 6 questions:
+Ask only what the material didn't show, one at a time, numbered, up to 10 questions. Always ask the first four unless the material already answered them:
+
+- "Your written voice and your speaking voice can be different. Do you want your writing to sound exactly like you talk, or like you at your most polished and articulate? How polished, on a scale from chatty to professional?"
+- "Does that change by channel (Instagram, email, your website, replies to enquiries)? Tell me how each one should feel."
+- "Should a story post (a session, a dog) always end with a sales message or call to action, or can it just be a story? When should it sell?"
+- "When an AI draft doesn't sound like you, what specifically is off? Too casual, too stiff, too salesy, too wordy, something else?"
 
 - "What word or phrase do you use all the time with clients?"
-- "What word makes you cringe when other photographers use it?" (Common: elevate, curate, magical, stunning, capturing memories, timeless, journey.)
+- "What word makes you cringe when other photographers use it?" (Common: elevate, curate, magical, stunning, capturing memories, timeless, journey.) Then show them the kit's default avoid-list (the AI tells below) and ask: "Is there any word or phrase on this list that you actually use and want to keep?" Anything they say they use goes under "Words I use", and comes off the avoid-list in their file.
 - "Your hard rules. Things you'd never do or say in your writing?"
 - "Emoji and exclamation marks: none, a few, lots?"
-- "Does your voice change between Instagram, email and your website?"
 - "How do you open an email to a new client, and how do you sign off? Exact words."
 - "Is there something you say to clients that other photographers near you don't?"
 
@@ -87,6 +91,7 @@ Ask only what the material didn't show, one at a time, up to 6 questions:
 {Every word they flagged, plus the specific phrases they confirmed from the "not me" sample.}
 
 ## AI tells (kit defaults, delete any you actually like)
+_Words I want to keep, even though the kit's defaults avoid them: {anything they said they use}_
 1. No fragment triplets for effect ("The muddy paws. The head tilt. The sigh.").
 2. No "it's not just X, it's Y".
 3. No lists of three by habit.
@@ -99,6 +104,12 @@ Ask only what the material didn't show, one at a time, up to 6 questions:
 - **Excited:** {observation + quote}
 - **Explaining prices or process:** {…}
 - **Reassuring a nervous client:** {…}
+
+## How polished
+{Chatty to professional, in their words. Written voice versus spoken voice.}
+
+## When to sell
+{Whether story posts end with a call to action, and when they do.}
 
 ## By channel
 - **Instagram:** {length, opener, emoji, call to action}
@@ -119,11 +130,13 @@ Before showing anything written as me: Would I say this out loud? Could only I h
 {1 or 2 of their strongest real pieces, verbatim: a stretch of transcript in their words, and a real caption or email.}
 ```
 
-Tick step 4 in `TODO.md`.
+Tick step 4 in `TODO.md`. This step isn't done until the writing test below has passed.
 
 ## Finish
 
-Use the finish format from the root `CLAUDE.md`. Under **What I saved**, write out `voice.md` in full. Then ask: "Tell me about one recent session in two lines: the dog, and one thing that happened." Write **one sample caption** about it in the new voice, using only what they told you and no prices, and ask:
+Use the finish format from the root `CLAUDE.md`. Under **What I saved**, write out `voice.md` in full. Then run the writing test, so the voice is checked on a real piece of writing, not only described. Ask: "Pick a real piece of writing you need this week: a caption, a reply to an enquiry, or an email. Tell me what it's for in two lines." If they have none, ask: "Tell me about one recent session in two lines: the dog, and one thing that happened." Write **one draft** of it in the new voice, using only what they told you and no prices. Don't add a call to action unless they said to.
 
-**Your question:** "Does that caption sound like you? Tell me what's off and I'll fix the voice file, or say 'looks good'."
+**Your question:** "Does that sound like you at your best? Tell me what's off and I'll fix the voice file and write it again, or say 'looks good'. Expect two or three rounds: that's normal, and each round makes the file better."
+
+Keep going until they say it sounds like them, and update `brand/voice.md` after each round.
 **Next step:** `/brand-look`
