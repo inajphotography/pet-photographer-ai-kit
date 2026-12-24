@@ -19,13 +19,17 @@ Read `business/context.md`. Say: "You've already got a context file. Want to upd
 
 > This is the file Claude reads first, every time. Get it right once and you stop re-explaining your business in every chat.
 >
-> I'll ask you about 12 questions, one at a time. Answer like you're briefing a smart new assistant. Honest and specific beats polished.
+> I'll ask you about 12 questions, one at a time, numbered so you can see how far along you are. Answer like you're briefing a smart new assistant. Honest and specific beats polished.
 >
-> **Tell me about your business in a few sentences. What do you photograph, where are you based, and who is it for?**
+> **Before the first question: have you already written any of this down?** A price list, an about page, a business plan, notes, an old brief. Paste it or drag it in and I'll read it first, then only ask about what's missing. If you've got nothing, say "nothing yet" and we'll start from scratch.
+>
+> **Question 1 of 12. Tell me about your business in a few sentences. What do you photograph, where are you based, and who is it for?**
 
 ## The questions
 
-Ask these one at a time, in order. Play back what you heard before moving on ("So you're full-service, in-person ordering, average sale around $X. Have I got that right?"). Skip any question their earlier answers already covered.
+Ask these one at a time, in order, numbered ("Question 4 of 12"). After each answer, say in one short line what you understood ("Full-service, in-person ordering, average sale around $X.") and ask the next question straight away in the same message. Don't ask "have I got that right?" and wait: if you've got it wrong they'll say so, and you fix it. Never repeat a question they've already answered.
+
+If they handed over documents at the start, read them first. Tell them in one short list which of the 12 questions the documents already answer, and ask only the rest. If a document and an answer disagree, ask which is current. Don't pick one yourself.
 
 1. **The business.** (Opening question above.)
 2. **How clients buy.** "Walk me through how a client buys from you. Session fee then they order prints and wall art afterwards? Or one price for digital files? What's your session fee, and what does the typical client spend?" If they're vague on spend: "Roughly, across your last ten clients, what did the typical one spend?"
@@ -42,11 +46,19 @@ Ask these one at a time, in order. Play back what you heard before moving on ("S
 
 ## Read
 
-Nothing before the interview. If they paste a price list, a website page or an about page, read it and use their exact words and numbers.
+Nothing before the interview, unless they hand over documents when you offer. If they paste a price list, a website page, an about page or notes, read it and use their exact words and numbers.
 
 ## Write
 
 **`business/context.md`**, under 200 lines, using the template below. Fill every section with their real answers. Where you don't have something, write `To be confirmed`. Never round or invent a number. Use their words for their clients and products.
+
+**Sort every answer into one of four kinds before you write it down:**
+- **Confirmed decision:** a rule they've firmly decided ("I never discount"). Goes in the main sections.
+- **Preference:** something they like but would bend ("I'd rather not do midday sessions"). Goes under Preferences, never under a "never" or "rules" heading.
+- **Idea being considered:** not decided yet. Goes under Ideas, and Claude must not treat it as live.
+- **Old offer or policy:** no longer true, or mentioned in older material. Goes under Old. Never carry it forward into current sections.
+
+When you can't tell which kind it is, ask: "Is that a firm rule, a preference, or something you're still thinking about?" Never turn a preference into a rule.
 
 ```markdown
 # Context: {business name}
@@ -66,7 +78,7 @@ Nothing before the interview. If they paste a price list, a website page or an a
 {Short version. Full detail: ideal-client/ideal-client.md (step 2).}
 
 ## Who I say no to
-These are rules, not preferences.
+Confirmed decisions only. Preferences go under "Preferences" below.
 - **Clients:** {…}
 - **Tactics and platforms:** {…}
 
@@ -92,6 +104,15 @@ These are rules, not preferences.
 
 ## What AI keeps getting wrong
 {Their corrections.}
+
+## Preferences
+{Things they like but would bend. Not rules.}
+
+## Ideas I'm considering
+{Not decided. Not live. Don't suggest or write as if they are.}
+
+## Old offers and policies
+{No longer true. Kept so Claude knows to ignore them. Never use these in current work.}
 ```
 
 Also tick step 1 in `TODO.md`, and add a line for anything marked `To be confirmed`.
@@ -100,5 +121,5 @@ Also tick step 1 in `TODO.md`, and add a line for anything marked `To be confirm
 
 Use the finish format from the root `CLAUDE.md`. Under **What I saved**, write out `context.md` in full.
 
-**Your question:** "Read it through. Does it sound like your business? Tell me what's off and I'll fix it, or say 'looks good'."
+**Your question:** "Read it through before we move on. Does it sound like your business? Check two things in particular: is everything under 'Who I say no to' a firm rule, and is anything old listed as current? Tell me what's off and I'll fix it, or say 'looks good'."
 **Next step:** `/ideal-client`

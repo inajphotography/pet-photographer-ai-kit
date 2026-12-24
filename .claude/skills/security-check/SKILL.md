@@ -54,4 +54,6 @@ If step 9 is done and this was their first time through all the steps, add: "Tha
 - "Give me 10 post ideas from the questions my ideal client asks."
 - "Check my website for Google and AI search and give me a fix list."
 
+And, if `/build-a-tool` isn't ticked in `TODO.md`: "Or type `/build-a-tool` to build your own in-person sales ordering app, with your real prices."
+
 Then: "When I get something wrong, say 'fix that and save it to my files' and I'll remember. When something in your business changes, run that step again."

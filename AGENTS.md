@@ -19,3 +19,4 @@ This folder works the same way in Codex as in Claude Code.
 | 7 | enquiry replies | `.claude/skills/enquiry-replies/SKILL.md` |
 | 8 | security check | `.claude/skills/security-check/SKILL.md` |
 | 9 | ground rules | `.claude/skills/ground-rules/SKILL.md` |
+| 10 | ordering app, build a tool (optional) | `.claude/skills/build-a-tool/SKILL.md` |

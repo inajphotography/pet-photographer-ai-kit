@@ -15,7 +15,7 @@ The last setup step. It asks almost nothing, because the other steps already hol
 
 - `business/context.md` (the whole file, so you know what's already answered)
 - `TODO.md` (which steps are done)
-- A list of which step files exist: `ideal-client/ideal-client.md`, `ideal-client/persona-prompt.md`, `offer/offer.md`, `brand/voice.md`, `brand/brand.md`, `content/week-1.md`, `enquiries/replies.md`
+- A list of which step files exist: `ideal-client/ideal-client.md`, `ideal-client/persona-prompt.md`, `offer/offer.md`, `brand/voice.md`, `brand/brand.md`, `content/week-1.md`, `enquiries/replies.md`, and `tools/ordering-app/index.html`
 - On a rerun: the existing **My rules** section, and the numbered rules under **How Claude writes and behaves**
 
 If `business/context.md` doesn't exist, stop and say: "Run `/context-file` first, this step adds to it."
@@ -54,8 +54,9 @@ Update **`business/context.md`** only. Add or update these two sections (on a re
 | `content/week-1.md` | {…} | Post ideas and captions |
 | `enquiries/replies.md` | {…} | Replying to an enquiry |
 | `outputs/` | Finished drafts, dated | {where to find the latest work} |
+| `tools/` | {only if it exists: my in-person sales ordering app, and what's in it so far} | Using or changing my ordering app |
 
-Also list `ideal-client/persona-prompt.md` (test captions on your ideal client) and `TODO.md` (what's left to do). If a step hasn't been done, write `Not made yet` in the "What's in it" column and the real command in "Read it for", for example `run /voice`.
+Also list `ideal-client/persona-prompt.md` (test captions on your ideal client) and `TODO.md` (what's left to do). If a step hasn't been done, write `Not made yet` in the "What's in it" column and the real command in "Read it for", for example `run /voice`. For `tools/`, if there's none yet, write `Not made yet` and `optional, run /build-a-tool`.
 ```
 
 Create `outputs/` if it's missing. Tick step 9 in `TODO.md`. In the finish message, name any section you changed besides the two new ones.
@@ -65,4 +66,4 @@ Create `outputs/` if it's missing. Tick step 9 in `TODO.md`. In the finish messa
 Use the finish format from the root `CLAUDE.md`. Under **What I saved**, write out the two new sections in full.
 
 **Your question:** "Read the rules and the map. Is anything missing or wrong? Tell me and I'll fix it, or say 'looks good'."
-**Next step:** `/security-check` if you haven't run it yet. Otherwise you're done: open a new chat in this folder and ask for what you need.
+**Next step:** `/security-check` if you haven't run it yet. Otherwise you're done: open a new chat in this folder and ask for what you need. If you'd like your own in-person sales ordering app, type `/build-a-tool`.

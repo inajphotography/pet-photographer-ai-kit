@@ -24,6 +24,7 @@ If they share a guide, screenshot or brand kit, read it and play back what you f
 
 1. **Main colours.** "What are your main brand colours, with hex codes? They look like #A1B2C3." If they don't know: "Open Canva, go to Brand, and the codes are under each colour. Or open your logo file in Canva and click the colour."
 2. **Other colours.** "Any other colours you use: backgrounds, accents, neutrals? Hex codes too."
+   **Then ask how the colours work together.** A palette doesn't say which colour does what, and without it designs drift. "Which colour leads, the one people notice first? Which is for backgrounds? Which is for body text? Which should only show up as a small accent? And which colours should never sit next to each other?" Write each colour's job in the table. If they're not sure, show them what you'd suggest from the palette and ask them to correct it. Never decide silently.
 3. **Fonts.** "What font do you use for headings, and what for body text? Names if you know them."
 4. **Logo.** "Describe your logo: text, an icon, or both? What colours? Any versions (light on dark, dark on light)?" If they have the file, suggest saving it into the `brand/` folder as `logo.png`.
 5. **Layout.** "Lots of white space or packed with detail? Photo-heavy or clean and minimal?"
@@ -39,9 +40,11 @@ If they share a guide, screenshot or brand kit, read it and play back what you f
 > Read this before designing anything: guides, price lists, proposals, pages.
 
 ## Colours
-| Name | Hex | Use |
-|---|---|---|
-| {e.g. Sage} | {#XXXXXX} | {e.g. headings, buttons} |
+| Name | Hex | Job (leads / background / text / accent only) | Use |
+|---|---|---|---|
+| {e.g. Sage} | {#XXXXXX} | {e.g. leads} | {e.g. headings, buttons} |
+
+**Rough proportions:** {for example "mostly cream background, sage for headings, terracotta only as a small accent"}
 
 ## Fonts
 - **Headings:** {font}

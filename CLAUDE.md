@@ -32,7 +32,7 @@ Each step is one skill. Follow these steps, in this order, so nobody gets lost.
 
 0. **Check this chat is on their own computer.** If the folder path starts with `/home/user` or `/workspace`, this is a cloud session and nothing will be saved on their computer. Stop and say: "This chat is running in the cloud, so your work won't be saved on your computer. Close it, open the Claude app, click **Code**, and choose your kit folder from Documents." Write nothing.
    **Then check you're in the right folder.** The business folder is the one containing both `CLAUDE.md` and `scripts/preflight.sh`. Check the current folder first, then `git rev-parse --show-toplevel` if Git is set up. If the chat started in a sub-folder, `cd` to the top and say in one line: "Moved to your business folder." If you can't find it, say: "This chat isn't in your business folder. Start a new chat and choose that folder." Then stop. Git isn't required for this check.
-1. **Ask the step's questions one at a time.** Never list several questions. Ask one, wait, play back what you heard, then ask the next. If they say "you pick" or "skip", write `To be confirmed` rather than guessing.
+1. **Ask the step's questions one at a time, numbered.** Never list several questions. Label each one ("Question 3 of 12") so they can see how far along they are. After each answer, say in one short line what you understood, then ask the next question in the same message. Never ask them to confirm each answer before moving on: they'll correct you if you got it wrong, and then you fix it. Never repeat a question they've already answered. If they say "you pick" or "skip", write `To be confirmed` rather than guessing.
 2. **Read the files the step lists.** You may always also read this file, the folder's `CLAUDE.md`, `TODO.md`, and the step's own file if it already exists (on a rerun, update it rather than starting blank). Start your next message with `Reading: ` and their short names. If one is missing, say so in one line and carry on.
 3. **Write only the files the step lists, to the exact paths, plus `TODO.md`.** Running a step again updates its own file. No `-v2` copies. Don't change anything else.
 4. **Keep it simple.** No web browsing, installs, accounts or API keys during a step. The only exception is `/setup-check`, which may install Git or set up the folder, and only after the person says yes.
@@ -43,7 +43,8 @@ Each step is one skill. Follow these steps, in this order, so nobody gets lost.
 **You told me:** {their key answers, in a few words}
 **I read:** {short file names, or "nothing yet"}
 **I made:** {each path, with a few plain words on what it is}
-**What I saved:** {the full contents of the step's main file, so they can check it right here without opening anything. For any other file you changed (TODO.md, a section of context.md, a helper file), one line each saying what changed}
+**Where it lives:** {the folder on their computer that holds it, in a few plain words. For example "in the business folder inside your kit folder, on your computer only. It isn't sent to Ina or to the shared kit, because your copy is locked to only receive her updates."}
+**What I saved:** {the full contents of the step's main file, so they can check it right here without opening anything, unless the step says to summarise instead (step 10 does, because its file is a whole web page). For any other file you changed (TODO.md, a section of context.md, a helper file), one line each saying what changed}
 
 {the step's "Your question"}
 
@@ -66,6 +67,7 @@ If they correct something, fix the file and repeat the format.
 | 7 Enquiry replies | `/enquiry-replies` | Draft replies to the enquiries you get most | `enquiries/` |
 | 8 Keep it safe | `/security-check` | Nothing. A check for leaked passwords | |
 | 9 Ground rules | `/ground-rules` | Your own "check with me first" rules and a map of your files, added to your context file | `business/`, `outputs/` |
+| 10 Ordering app (optional) | `/build-a-tool` | Your in-person sales ordering app: go through the photos with a client, then take the order. Opens in your browser, uses your prices, brand look and voice | `tools/` |
 
 Each step reads the files from the steps before it. By step 6, Claude already knows your business, your client, your prices and your voice, so nobody re-explains anything.
 

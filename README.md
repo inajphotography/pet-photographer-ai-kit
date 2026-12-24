@@ -11,8 +11,27 @@ Every part of your business gets a folder. Every decision gets written into a fi
 ## Before you start
 
 - **Talk, don't type.** Click the microphone in the message box and talk your answers. You'll give it far more detail, far faster.
-- **Give it an hour or two.** All 10 steps take most people one to two hours. Breaks are fine. Each step tells you where you're up to.
+- **Give it an hour or two.** Steps 0 to 9 take most people one to two hours. Breaks are fine. Each step tells you where you're up to. Step 10, building your own tool, is optional and takes about another hour.
 - **Always start in your kit folder.** Every new chat, check it says your kit folder under the message box. If it says "no folder", click **Choose folder** and pick it.
+
+## What to gather first
+
+You don't need everything, but the more you bring, the less Claude will ask you. Don't spend ages tidying anything. Rough is fine.
+
+- **A price list or product guide.** Any format. Claude uses it to get every number right.
+- **Real words from your clients.** Three to five of any of these: an enquiry email, a DM, a text from a client, a Google review. Your own replies are optional, and they help me see how the conversation went. Claude takes out surnames and contact details.
+- **A transcript of you talking.** A client Zoom, a voice memo about a favourite session, or a video of you talking with its captions. This is how Claude hears your voice.
+- **Two or three things you've written** that sound like you, and one that didn't.
+- **Your brand details.** Colour codes, fonts and your logo file, if you have them.
+- **Anything you've already written about your business.** An about page, notes, a business plan. Claude reads it first and only asks about the gaps.
+
+## What's happening on your computer
+
+Your kit folder is a copy of Ina's kit, saved on your computer. Git is a small helper program that keeps the copy tidy and lets you get Ina's updates. GitHub is the website where Ina's original lives.
+
+Everything you write in this folder stays on your computer. Once the setup check has locked your copy, nothing can be sent back to Ina or added to the shared kit. You can rename the folder or move it, just choose it again when you start a chat. If you'd like a backup, you can make your own **private** copy on GitHub that only you can see. The setup check walks you through it.
+
+On a Mac, a pop-up may ask to install "command line developer tools". That's Git. Click **Install** and wait 5 to 10 minutes. It can hide behind other windows.
 
 ## Start here
 
@@ -35,6 +54,7 @@ Every part of your business gets a folder. Every decision gets written into a fi
 | 7 | `/enquiry-replies` | Draft replies to the enquiries you get most |
 | 8 | `/security-check` | A check for leaked passwords and client details |
 | 9 | `/ground-rules` | Your own "check with me first" rules, and a map of your files |
+| 10 | `/build-a-tool` | Optional. Your own in-person sales ordering app, opened in your browser: go through the photos with your client, then take the order with your real prices |
 
 ## After the steps: now use it
 

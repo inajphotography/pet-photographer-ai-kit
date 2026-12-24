@@ -39,6 +39,8 @@ If they have nothing written down, ask one at a time:
 
 If they don't know an answer, write `To be confirmed`. Don't fill the gap.
 
+**Sort everything into current, old and ideas.** Photographers often change their offers. Before you write, ask: "Is everything you've told me live right now? Is anything an old offer you've stopped, or an idea you're still thinking about?" Only current offers and prices go in the main sections. Put old ones under "Old offers (not live)" and ideas under "Ideas (not decided)". If this file disagrees with `business/context.md`, say so and ask which is right. Don't pick one yourself.
+
 ## Write
 
 **`offer/offer.md`** (under 150 lines):
@@ -68,6 +70,12 @@ If they don't know an answer, write `To be confirmed`. Don't fill the gap.
 
 ## How booking works
 {Numbered steps, enquiry to delivery, in their words. For each: what happens, and what they send. E.g. "1. Enquiry: I reply within a day and invite them to a free consult call."}
+
+## Old offers (not live)
+{Offers or prices they've stopped. Kept so Claude never uses them.}
+
+## Ideas (not decided)
+{Not live. Don't quote or promote.}
 
 ## What we don't sell
 {…}
