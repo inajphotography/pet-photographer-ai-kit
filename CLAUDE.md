@@ -44,7 +44,7 @@ Each step is one skill. Follow these steps, in this order, so nobody gets lost.
 **I read:** {short file names, or "nothing yet"}
 **I made:** {each path, with a few plain words on what it is}
 **Where it lives:** {the folder on their computer that holds it, in a few plain words. For example "in the business folder inside your kit folder, on your computer only. It isn't sent to Ina or to the shared kit, because your copy is locked to only receive her updates."}
-**What I saved:** {the full contents of the step's main file, so they can check it right here without opening anything. For any other file you changed (TODO.md, a section of context.md, a helper file), one line each saying what changed}
+**What I saved:** {the full contents of the step's main file, so they can check it right here without opening anything, unless the step says to summarise instead (step 10 does, because its file is a whole web page). For any other file you changed (TODO.md, a section of context.md, a helper file), one line each saying what changed}
 
 {the step's "Your question"}
 
@@ -67,6 +67,7 @@ If they correct something, fix the file and repeat the format.
 | 7 Enquiry replies | `/enquiry-replies` | Draft replies to the enquiries you get most | `enquiries/` |
 | 8 Keep it safe | `/security-check` | Nothing. A check for leaked passwords | |
 | 9 Ground rules | `/ground-rules` | Your own "check with me first" rules and a map of your files, added to your context file | `business/`, `outputs/` |
+| 10 Ordering app (optional) | `/build-a-tool` | Your in-person sales ordering app: go through the photos with a client, then take the order. Opens in your browser, uses your prices, brand look and voice | `tools/` |
 
 Each step reads the files from the steps before it. By step 6, Claude already knows your business, your client, your prices and your voice, so nobody re-explains anything.
 

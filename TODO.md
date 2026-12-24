@@ -12,3 +12,4 @@ One list for the whole business. Each step ticks itself off and adds anything it
 - [ ] Step 7: `/enquiry-replies` → `enquiries/replies.md`
 - [ ] Step 8: `/security-check`
 - [ ] Step 9: `/ground-rules` → rules and file map in `business/context.md`
+- [ ] Step 10 (optional): `/build-a-tool` → `tools/ordering-app/index.html`

@@ -11,7 +11,7 @@ Every part of your business gets a folder. Every decision gets written into a fi
 ## Before you start
 
 - **Talk, don't type.** Click the microphone in the message box and talk your answers. You'll give it far more detail, far faster.
-- **Give it an hour or two.** All 10 steps take most people one to two hours. Breaks are fine. Each step tells you where you're up to.
+- **Give it an hour or two.** Steps 0 to 9 take most people one to two hours. Breaks are fine. Each step tells you where you're up to. Step 10, building your own tool, is optional and takes about another hour.
 - **Always start in your kit folder.** Every new chat, check it says your kit folder under the message box. If it says "no folder", click **Choose folder** and pick it.
 
 ## What to gather first
@@ -54,6 +54,7 @@ On a Mac, a pop-up may ask to install "command line developer tools". That's Git
 | 7 | `/enquiry-replies` | Draft replies to the enquiries you get most |
 | 8 | `/security-check` | A check for leaked passwords and client details |
 | 9 | `/ground-rules` | Your own "check with me first" rules, and a map of your files |
+| 10 | `/build-a-tool` | Optional. Your own in-person sales ordering app, opened in your browser: go through the photos with your client, then take the order with your real prices |
 
 ## After the steps: now use it
 
