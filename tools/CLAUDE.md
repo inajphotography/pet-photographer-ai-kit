@@ -13,3 +13,10 @@
 Nothing built here takes payment, sends messages or posts anything.
 
 - None yet. Once it's built, this line says what's in the app so far, and the month its prices were taken from `offer/offer.md`.
+
+## In this folder
+
+- **Does on its own:** Builds and rebuilds your ordering app from your own files.
+- **Asks first:** Putting anything online or sharing the folder. Run `/security-check` first. Adding any outside link, script or sign-in to a tool.
+- **Rhythm:** Rebuild your ordering app whenever your prices change. Add one new piece at a time, like wall art or albums.
+- **Records:** decisions about this folder go in `decisions.md`.

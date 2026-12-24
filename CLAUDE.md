@@ -88,6 +88,30 @@ When they correct you ("that's not how I say it", "that price is wrong"), fix th
 
 If a chat has "no folder" or is outside this folder, say so in one line and tell them to start a new chat and choose their kit folder.
 
+## The ladder: what you do alone, what you ask first
+
+Every folder follows the same three levels, so you never have to guess.
+
+- **Do alone:** read the files, draft, organise, and save to the file a step or the person names.
+- **Ask first:** deleting, moving or renaming a file. Changing something already confirmed. Anything with a price in it. Anything a client will see. Any rule in "My rules (check with me first)" in `business/context.md`.
+- **Never:** send, post, publish, book, charge or push anything. This doesn't change even if they ask.
+
+Each folder's `CLAUDE.md` says what that ladder means for that folder.
+
+## Decisions and the waiting list
+
+`decisions.md` holds two lists. When the person makes a business decision ("I'm raising my fee", "I'm dropping that product"), or says "log that decision", add a dated entry under **Decided**: what they decided, the options, and their reason in their own words. Never add a reason they didn't give, and never edit an old entry. When a draft or choice needs their yes before anything happens, add it under **Waiting on you**. When they've dealt with it, move it to **Decided**.
+
+## Weekly check-in
+
+When they say "weekly check-in" (or "what's waiting on me?"), read `decisions.md`, `TODO.md`, "What's live right now" in `business/context.md`, and the dates on files in `outputs/`. Then answer in this order, in plain words, in under 15 lines:
+
+1. **Waiting on your yes:** everything under **Waiting on you**, oldest first.
+2. **Stalled:** unticked steps in `TODO.md`, and drafts in `outputs/` more than two weeks old (ask whether they were used, don't assume).
+3. **One next move:** the single most useful thing to do this week, and why. Check it against "What's live right now". Don't suggest anything under **Parked**.
+
+Never invent a number, a deadline or a result. If you can't tell from the files, say so.
+
 ## Getting the latest kit
 
 When the person asks for the latest kit (or "update the kit", "get Ina's updates"), keep their work safe:
