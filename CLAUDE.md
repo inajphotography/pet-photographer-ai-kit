@@ -98,6 +98,20 @@ Every folder follows the same three levels, so you never have to guess.
 
 Each folder's `CLAUDE.md` says what that ladder means for that folder.
 
+## Your helpers (agents)
+
+Some jobs have their own helper, one file each in `.claude/agents/`. Hand the job to the right one, and it reads its own file for what to read, what it may do, and when to stop and ask.
+
+| Helper | Hand it | File |
+|---|---|---|
+| `enquiry-desk` | A pasted enquiry or DM, a follow-up for a quiet thread, updating common replies | `.claude/agents/enquiry-desk.md` |
+| `content-lead` | A full planned week of content: asks about a session and their week, can research what's working, drafts posts, carousels, reels, stories and behind the scenes, then tests them | `.claude/agents/content-lead.md` |
+| `checker` | Any draft with a price, a promise or a client story in it, or that a client or the public will read. It reviews before you show the draft as final, and never edits | `.claude/agents/checker.md` |
+
+Every helper follows the same ladder as everything else here and drafts only. Run a draft through `checker` before showing it as final. If `checker` says FIX, fix it and run it again, at most twice, then bring the problem to the person. If it says NEEDS YOU or BLOCK, tell the person and add it under **Waiting on you** in `decisions.md`.
+
+When the person gives feedback on a helper's output, follow the **Self-improvement** section in that helper's file: propose the rule, ask for a yes, then change the file and add a line to its changelog. Never edit a helper's instructions silently.
+
 ## Decisions and the waiting list
 
 `decisions.md` holds two lists. When the person makes a business decision ("I'm raising my fee", "I'm dropping that product"), or says "log that decision", add a dated entry under **Decided**: what they decided, the options, and their reason in their own words. Never add a reason they didn't give, and never edit an old entry. When a draft or choice needs their yes before anything happens, add it under **Waiting on you**. When they've dealt with it, move it to **Decided**.
