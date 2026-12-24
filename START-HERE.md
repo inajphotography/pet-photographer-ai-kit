@@ -26,6 +26,7 @@ Read this first, every time you're lost. It says what every folder is for and wh
 | `enquiries/` | Draft replies to the enquiries you get most | Step 7 |
 | `tools/` | Things you build for yourself, like your in-person sales ordering app | Step 10 (optional) |
 | `outputs/` | Finished drafts for you to check, with the date first | Any chat |
+| `.claude/agents/` | Your helpers, one file each: `enquiry-desk`, `content-lead` and `checker`. Hand a job to the right one. | The kit |
 | `scripts/` | A helper that checks your computer is ready. Leave it alone | The kit |
 
 Files in the top of the folder: `CLAUDE.md` and `AGENTS.md` (the rules Claude and Codex follow), `README.md` (setup), `TODO.md` (your steps), `decisions.md` (your decisions and what's waiting on you), `SECURITY-CHECKLIST.md`.
@@ -39,6 +40,18 @@ Every folder follows the same ladder, so you only need to learn it once.
 | **Does on its own** | Reads your files. Drafts. Organises. Saves to the file a step names. |
 | **Asks first** | Deleting, moving or renaming a file. Changing something you've already confirmed. Anything with a price in it. Anything a client will see. |
 | **Never** | Sends, posts, publishes, books, charges or pushes anything. Everything is a draft for you to check, even if you ask. |
+
+## Your helpers
+
+Three helpers each have their own file in `.claude/agents/`. Each file says what the helper reads, what it makes, what it may do alone, when it stops to ask you, and how it learns from your feedback.
+
+- **enquiry-desk:** drafts replies to enquiries and follow-ups.
+- **content-lead:** plans a full week of content. It asks about a session and your week, can research what's working (with your yes), drafts posts, carousels, reels, stories and behind the scenes, then tests them as your ideal client before you see them.
+
+Skills the content lead (or you) can run any time: `/hooks` for first lines, `/repurpose` to turn one piece into several posts, `/carousel` to write and design a carousel with your photos and colours.
+- **checker:** reviews a draft before you see it as final: prices, claims, your voice, privacy. It never edits.
+
+Say "use the enquiry desk for this" or "ask the checker to look at that". When you give feedback on what a helper made, it will propose a rule and ask for your yes before it changes its own instructions.
 
 ## A weekly rhythm
 

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAROUSEL_TITLE</title>
+<!-- FONTS: if the photographer's heading or body font is a Google Font, add its one <link> here. Otherwise delete this line and use the font names from brand/brand.md with a fallback. -->
+<style>
+/* Replace every CAPITALISED value with the photographer's own, from brand/brand.md. Never invent a colour or font. */
+:root{
+  --bg:BG_COLOUR;          /* page and plain-slide background */
+  --ink:INK_COLOUR;        /* main text on light slides */
+  --accent:ACCENT_COLOUR;  /* their main brand colour */
+  --soft:SOFT_COLOUR;      /* a pale tint of their palette, for cards */
+  --on-photo:#FFFFFF;      /* text over photos */
+  --head:HEADING_FONT, Georgia, serif;
+  --body:BODY_FONT, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#d9d4cf;font-family:var(--body);color:var(--ink)}
+.deck{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px 0}
+/* Each slide is exactly 1080 x 1350. The preview scales it to fit the screen. */
+.frame{width:calc(1080px * var(--s,1));height:calc(1350px * var(--s,1))}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);transform:scale(var(--s,1));transform-origin:top left}
+.photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.38) 38%,rgba(0,0,0,0) 70%)}
+.num{position:absolute;top:44px;right:56px;font-size:30px;letter-spacing:.08em;opacity:.8}
+.swipe{position:absolute;bottom:48px;right:56px;font-size:30px;letter-spacing:.08em}
+h2{font-family:var(--head);font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0}
+
+/* STYLE 1: photo story. A photo fills the slide and the words sit over a soft shade. */
+.story .words{position:absolute;left:72px;right:72px;bottom:120px;color:var(--on-photo)}
+.story h2{font-size:84px;margin-bottom:28px}
+.story p{font-size:40px;line-height:1.38}
+.story .num,.story .swipe{color:var(--on-photo)}
+.story.plain{background:var(--accent)}
+.story.plain .words{top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+
+/* STYLE 2: tweet. A clean card that reads like a post. */
+.tweet{background:var(--bg)}
+.tweet .card{position:absolute;left:64px;right:64px;top:120px;bottom:120px;background:var(--soft);border-radius:36px;padding:64px;display:flex;flex-direction:column}
+.tweet .who{display:flex;align-items:center;gap:24px;margin-bottom:44px}
+.tweet .av{width:96px;height:96px;border-radius:50%;background:var(--accent) center/cover;flex:none}
+.tweet .nm{font-weight:700;font-size:38px;line-height:1.1}
+.tweet .hd{font-size:30px;opacity:.65}
+.tweet h2{font-size:72px;margin-bottom:30px}
+.tweet p{font-size:42px;line-height:1.4}
+.tweet .num,.tweet .swipe{color:var(--ink)}
+
+/* A tweet slide with no photo: bigger words so the card isn't empty */
+.tweet:not(.withphoto) h2{font-size:88px}
+.tweet:not(.withphoto) p{font-size:52px;line-height:1.38}
+
+/* STYLE 3: tweet plus photo. The same card with a photo under the words. */
+.tweet .pic{margin-top:auto;height:520px;border-radius:24px;background-size:cover;background-position:center;flex:none}
+.tweet.withphoto h2{font-size:62px;margin-bottom:22px}
+.tweet.withphoto p{font-size:38px;line-height:1.38;margin-bottom:34px}
+
+/* Colour slide for a call to action */
+.cta{background:var(--accent);color:#fff}
+.cta .words{position:absolute;left:72px;right:72px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+.cta h2{font-size:92px;margin-bottom:30px;color:#fff}
+.cta p{font-size:44px;line-height:1.38}
+.cta .num,.cta .swipe{color:#fff}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+<!--
+SLIDES: one block per slide, in order. Use ONE style for the whole carousel, except the last slide may be .cta.
+
+Photo story slide:
+<div class="frame"><section class="slide story" id="s1"><div class="photo" style="background-image:url('photos/FILE.jpg')"></div><div class="shade"></div><span class="num">1/8</span><div class="words"><h2>HEADLINE</h2><p>TEXT</p></div><span class="swipe">Swipe &rarr;</span></section></div>
+
+Photo story slide with no photo (colour slide):
+<div class="frame"><section class="slide story plain" id="s2"><span class="num">2/8</span><div class="words"><h2>HEADLINE</h2><p>TEXT</p></div></section></div>
+
+Tweet slide:
+<div class="frame"><section class="slide tweet" id="s3"><div class="card"><div class="who"><div class="av" style="background-image:url('photos/LOGO_OR_PORTRAIT.jpg')"></div><div><div class="nm">NAME</div><div class="hd">@HANDLE</div></div></div><h2>HEADLINE</h2><p>TEXT</p></div><span class="num">3/8</span></section></div>
+
+Tweet plus photo slide (add class withphoto and a .pic at the bottom of the card):
+<div class="frame"><section class="slide tweet withphoto" id="s4"><div class="card"><div class="who">...same as above...</div><h2>HEADLINE</h2><p>TEXT</p><div class="pic" style="background-image:url('photos/FILE.jpg')"></div></div><span class="num">4/8</span></section></div>
+
+Call to action slide (last):
+<div class="frame"><section class="slide cta" id="s8"><span class="num">8/8</span><div class="words"><h2>HEADLINE</h2><p>TEXT</p></div></section></div>
+-->
+SLIDES_HERE
+</div>
+<script>
+/* Preview only: scales the slides to fit the screen. Add ?slide=3 to the address to show slide 3 alone at full size (used to make the PNG files). */
+(function(){
+  var q=new URLSearchParams(location.search).get('slide');
+  var frames=[].slice.call(document.querySelectorAll('.frame'));
+  if(q){
+    frames.forEach(function(f,i){ if(String(i+1)!==q) f.style.display='none'; });
+    document.body.style.background='transparent';
+    var d=document.getElementById('deck'); d.style.padding='0'; d.style.gap='0';
+    document.documentElement.style.setProperty('--s','1');
+    return;
+  }
+  function fit(){
+    var s=Math.min(1,(window.innerWidth-32)/1080);
+    document.documentElement.style.setProperty('--s',s);
+  }
+  fit(); window.addEventListener('resize',fit);
+})();
+</script>
+</body>
+</html>
