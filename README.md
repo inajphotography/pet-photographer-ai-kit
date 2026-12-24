@@ -56,6 +56,10 @@ On a Mac, a pop-up may ask to install "command line developer tools". That's Git
 | 9 | `/ground-rules` | Your own "check with me first" rules, and a map of your files |
 | 10 | `/build-a-tool` | Optional. Your own in-person sales ordering app, opened in your browser: go through the photos with your client, then take the order with your real prices |
 
+## Where to look
+
+Open `START-HERE.md` for a map of every folder, what Claude does alone and what it asks first, and a simple weekly rhythm. `decisions.md` is where your decisions and the things waiting on your yes are kept.
+
 ## After the steps: now use it
 
 The folder is your business brain. Open a new chat in your kit folder and ask for what you need. A few to try:
